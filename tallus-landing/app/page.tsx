@@ -30,6 +30,6 @@ export default function Home() {
       <FinalCTASection />
       <Footer />
       <FloatingWhatsApp />
-    </main>
+    </main> // 
   )
 }
